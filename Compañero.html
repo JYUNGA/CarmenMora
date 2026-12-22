@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carmen Mora de Encalada | Síntesis Histórica (1965–2026)</title>
+    <meta name="description" content="Presentación compacta en formato diapositivas y mosaico Bento sobre la Unidad Educativa Carmen Mora de Encalada, Pasaje, El Oro (AMIE 07H00821).">
+
+    <!-- Google Fonts: Fraunces (Editorial Display) & Plus Jakarta Sans (UI/Cuerpo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Estilos CSS puros y ligeros (Sin frameworks externos para carga instantánea en GitHub Pages) -->
+    <style>
+        :root {
+            --emerald-deep: #0f3d2e;
+            --emerald-mid: #1c5e46;
+            --terracotta: #c85a32;
+            --terracotta-soft: #f5e2da;
+            --cream-sand: #f6f2ea;
+            --cream-card: #fffdf9;
+            --charcoal: #1e2421;
+            --muted: #526059;
+            --border: rgba(15, 61, 46, 0.12);
+            --shadow: 0 18px 40px -15px rgba(15, 61, 46, 0.14);
+            --radius-xl: 24px;
+            --radius-lg: 16px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+            background-color: var(--cream-sand);
+            color: var(--charcoal);
+            line-height: 1.55;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+            background-image: radial-gradient(circle at 10% 10%, rgba(28, 94, 70, 0.05) 0%, transparent 40%),
+                              radial-gradient(circle at 90% 90%, rgba(200, 90, 50, 0.06) 0%, transparent 40%);
+        }
+
+        h1, h2, h3, .font-display {
+            font-family: 'Fraunces', Georgia, serif;
+            letter-spacing: -0.02em;
+        }
+
+        /* =========================================
+           BARRA SUPERIOR EDITORIAL
+           ========================================= */
+        .topbar {
+            width: 100%;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 16px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-mark {
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            background: var(--emerald-deep);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .brand-text strong {
+            display: block;
+            font-family: 'Fraunces', serif;
+            font-size: 1rem;
+            color: var(--emerald-deep);
+            line-height: 1.1;
+        }
+
+        .brand-text span {
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--terracotta);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .mode-switch {
+            display: inline-flex;
+            background: rgba(15, 61, 46, 0.08);
+            padding: 4px;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+        }
+
+        .mode-btn {
+            border: none;
+            background: transparent;
+            color: var(--emerald-deep);
+            font-family: inherit;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 8px 14px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .mode-btn.active {
+            background: var(--emerald-deep);
+            color: var(--cream-sand);
+            box-shadow: 0 4px 12px rgba(15, 61, 46, 0.22);
+        }
+
+        /* =========================================
+           CONTENEDOR PRINCIPAL
+           ========================================= */
+        .app-main {
+            flex: 1;
+            width: 100%;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 8px 20px 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* =========================================
+           MODO 1: DECK DE DIAPOSITIVAS INTERACTIVO
+           ========================================= */
+        #deck-view {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .deck-stage {
+            position: relative;
+            width: 100%;
+            min-height: 520px;
+            background: var(--cream-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .slide {
+            display: none;
+            padding: 36px 40px;
+            flex: 1;
+            flex-direction: column;
+            justify-content: center;
+            animation: slideFade 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        .slide.active {
+            display: flex;
+        }
+
+        @keyframes slideFade {
+            from {
+                opacity: 0;
+                transform: translateY(14px) scale(0.99);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* Etiqueta superior de cada slide */
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--terracotta);
+            margin-bottom: 12px;
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 18px;
+            height: 2px;
+            background: var(--terracotta);
+            display: inline-block;
+        }
+
+        .slide-title {
+            font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+            color: var(--emerald-deep);
+            line-height: 1.12;
+            margin-bottom: 18px;
+        }
+
+        /* Layouts internos de las diapositivas */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 28px;
+            align-items: center;
+        }
+
+        .grid-equal {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        /* Tarjeta de cifras clave */
+        .stat-pill {
+            background: var(--cream-sand);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 18px;
+            transition: transform 0.25s ease, border-color 0.25s ease;
+        }
+
+        .stat-pill:hover {
+            transform: translateY(-3px);
+            border-color: var(--terracotta);
+        }
+
+        .stat-pill .num {
+            font-family: 'Fraunces', serif;
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--emerald-deep);
+            line-height: 1;
+            margin-bottom: 6px;
+        }
+
+        .stat-pill.accent {
+            background: var(--emerald-deep);
+            color: var(--cream-sand);
+            border-color: var(--emerald-deep);
+        }
+
+        .stat-pill.accent .num {
+            color: #f4c6b5;
+        }
+
+        .stat-pill .label {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--muted);
+        }
+
+        .stat-pill.accent .label {
+            color: rgba(246, 242, 234, 0.85);
+        }
+
+        /* Cajas de contenido editorial */
+        .info-box {
+            background: var(--cream-sand);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 20px;
+        }
+
+        .info-box.dark {
+            background: var(--emerald-deep);
+            color: var(--cream-sand);
+            border-color: transparent;
+        }
+
+        .info-box.warm {
+            background: var(--terracotta-soft);
+            border-color: rgba(200, 90, 50, 0.25);
+        }
+
+        .info-box h3 {
+            font-size: 1.15rem;
+            color: var(--emerald-deep);
+            margin-bottom: 8px;
+        }
+
+        .info-box.dark h3 {
+            color: #f6d3c5;
+        }
+
+        .info-box p, .info-box li {
+            font-size: 0.92rem;
+            color: var(--charcoal);
+        }
+
+        .info-box.dark p, .info-box.dark li {
+            color: rgba(246, 242, 234, 0.9);
+        }
+
+        .clean-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        .clean-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--terracotta);
+            margin-top: 7px;
+            flex-shrink: 0;
+        }
+
+        /* Etiquetas de rectores / especialidades */
+        .tag-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .tag {
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: #fff;
+            border: 1px solid var(--border);
+            color: var(--emerald-deep);
+        }
+
+        .tag.solid {
+            background: var(--emerald-mid);
+            color: #fff;
+            border-color: var(--emerald-mid);
+        }
+
+        /* Línea de tiempo horizontal compacta dentro del slide */
+        .mini-timeline {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            margin-top: 18px;
+            position: relative;
+        }
+
+        .mt-item {
+            background: var(--cream-sand);
+            border-top: 3px solid var(--emerald-deep);
+            border-radius: 0 0 12px 12px;
+            padding: 12px;
+        }
+
+        .mt-item.highlight {
+            border-top-color: var(--terracotta);
+        }
+
+        .mt-item span {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--terracotta);
+            display: block;
+            margin-bottom: 3px;
+        }
+
+        .mt-item p {
+            font-size: 0.8rem;
+            line-height: 1.35;
+        }
+
+        /* Barra de controles del deck */
+        .deck-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            padding: 12px 20px;
+            background: var(--cream-card);
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            box-shadow: 0 10px 25px -12px rgba(15, 61, 46, 0.12);
+        }
+
+        .nav-btn {
+            background: var(--emerald-deep);
+            color: var(--cream-sand);
+            border: none;
+            font-family: inherit;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 10px 18px;
+            border-radius: 999px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .nav-btn:hover:not(:disabled) {
+            background: var(--terracotta);
+            transform: translateY(-1px);
+        }
+
+        .nav-btn:disabled {
+            opacity: 0.35;
+            cursor: not-allowed;
+        }
+
+        .progress-dots {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .p-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 999px;
+            background: rgba(15, 61, 46, 0.2);
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .p-dot.active {
+            width: 28px;
+            background: var(--terracotta);
+        }
+
+        .slide-num {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--muted);
+            min-width: 44px;
+            text-align: center;
+        }
+
+        /* =========================================
+           MODO 2: VISTA RÁPIDA (MOSAICO BENTO)
+           ========================================= */
+        #bento-view {
+            display: none;
+            animation: slideFade 0.4s ease forwards;
+        }
+
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 16px;
+        }
+
+        .bento-card {
+            background: var(--cream-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-xl);
+            padding: 24px;
+            box-shadow: 0 10px 26px -16px rgba(15, 61, 46, 0.14);
+            transition: transform 0.25s ease, border-color 0.25s ease;
+        }
+
+        .bento-card:hover {
+            transform: translateY(-3px);
+            border-color: var(--terracotta);
+        }
+
+        .bento-card.dark {
+            background: var(--emerald-deep);
+            color: var(--cream-sand);
+            border-color: transparent;
+        }
+
+        .bento-card.warm {
+            background: var(--terracotta-soft);
+            border-color: rgba(200, 90, 50, 0.25);
+        }
+
+        .col-8 { grid-column: span 8; }
+        .col-6 { grid-column: span 6; }
+        .col-4 { grid-column: span 4; }
+        .col-12 { grid-column: span 12; }
+
+        .bento-card h3 {
+            font-size: 1.3rem;
+            color: var(--emerald-deep);
+            margin-bottom: 10px;
+        }
+
+        .bento-card.dark h3 {
+            color: #f6d3c5;
+        }
+
+        .bento-card p {
+            font-size: 0.9rem;
+            color: var(--charcoal);
+        }
+
+        .bento-card.dark p {
+            color: rgba(246, 242, 234, 0.9);
+        }
+
+        /* Nota de cierre discreta */
+        .footnote {
+            margin-top: 14px;
+            font-size: 0.78rem;
+            color: var(--muted);
+            padding-top: 12px;
+            border-top: 1px dashed var(--border);
+        }
+
+        /* =========================================
+           RESPONSIVE (MÓVIL Y TABLET)
+           ========================================= */
+        @media (max-width: 900px) {
+            .grid-2, .grid-equal, .grid-3, .mini-timeline {
+                grid-template-columns: 1fr;
+            }
+            .col-8, .col-6, .col-4 {
+                grid-column: span 12;
+            }
+            .slide {
+                padding: 26px 22px;
+            }
+            .deck-stage {
+                min-height: auto;
+            }
+            .emblem-box {
+                display: none;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .topbar {
+                justify-content: center;
+                text-align: center;
+            }
+            .deck-footer {
+                padding: 10px 12px;
+            }
+            .nav-btn span {
+                display: none;
+            }
+            .nav-btn {
+                padding: 10px 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Barra Superior -->
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-mark" aria-hidden="true">
+                <!-- Emblema geométrico minimalista -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f6f2ea" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3L4 9v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-8-6z"/>
+                    <path d="M9 21V12h6v9" stroke="#f4c6b5"/>
+                </svg>
+            </div>
+            <div class="brand-text">
+                <strong>Carmen Mora de Encalada</strong>
+                <span>AMIE 07H00821 · Pasaje, El Oro</span>
+            </div>
+        </div>
+
+        <!-- Selector de Vista: Diapositivas vs Mosaico Bento -->
+        <div class="mode-switch" role="tablist" aria-label="Cambiar modo de visualización">
+            <button class="mode-btn active" id="btn-mode-deck" onclick="switchMode('deck')">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M8 10h8M8 14h5"/></svg>
+                Diapositivas
+            </button>
+            <button class="mode-btn" id="btn-mode-bento" onclick="switchMode('bento')">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+                Vista Bento
+            </button>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="app-main">
+
+        <!-- =========================================
+             VISTA 1: DECK DE 6 DIAPOSITIVAS
+             ========================================= -->
+        <section id="deck-view" aria-label="Presentación por diapositivas">
+            <div class="deck-stage" id="swipe-stage">
+
+                <!-- SLIDE 1: PORTADA -->
+                <article class="slide active" data-slide="0">
+                    <div class="grid-2">
+                        <div>
+                            <div class="eyebrow">Reseña Histórica · Edición Compacta</div>
+                            <h1 class="slide-title">Unidad Educativa<br>Carmen Mora de Encalada</h1>
+                            <p style="font-size: 1.05rem; color: var(--muted); margin-bottom: 24px; max-width: 52ch;">
+                                Más de seis décadas de educación pública en <strong>Pasaje, provincia de El Oro</strong>. Sostenimiento fiscal y código <strong>AMIE 07H00821</strong>.
+                            </p>
+                            <div class="grid-3">
+                                <div class="stat-pill">
+                                    <div class="num">1965</div>
+                                    <div class="label">Año de fundación</div>
+                                </div>
+                                <div class="stat-pill accent">
+                                    <div class="num">61</div>
+                                    <div class="label">Aniversario (oct. 2026)</div>
+                                </div>
+                                <div class="stat-pill">
+                                    <div class="num">368</div>
+                                    <div class="label">Bachilleres (2025)</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="emblem-box" style="display: flex; justify-content: center;">
+                            <!-- Gráfico SVG abstracto/editorial -->
+                            <svg width="260" height="260" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <rect x="18" y="18" width="224" height="224" rx="48" fill="#0f3d2e"/>
+                                <circle cx="130" cy="130" r="78" stroke="#f6f2ea" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="6 6"/>
+                                <path d="M84 166L130 82L176 166H84Z" stroke="#c85a32" stroke-width="4" stroke-linejoin="round"/>
+                                <path d="M104 166L130 116L156 166" stroke="#f6f2ea" stroke-width="3" stroke-linejoin="round"/>
+                                <circle cx="130" cy="64" r="7" fill="#c85a32"/>
+                                <text x="130" y="202" text-anchor="middle" fill="#f6f2ea" font-family="Fraunces, serif" font-size="18" font-weight="700">1965 — 2026</text>
+                            </svg>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- SLIDE 2: ORÍGENES Y NACIONALIZACIÓN -->
+                <article class="slide" data-slide="1">
+                    <div class="eyebrow">02 · Orígenes y Nacionalización (1965–1970)</div>
+                    <h2 class="slide-title">De instituto municipal a colegio nacional</h2>
+                    <div class="grid-equal">
+                        <div class="info-box">
+                            <h3>Fundación Municipal (1965)</h3>
+                            <ul class="clean-list">
+                                <li><span class="dot"></span><span>Creado el <strong>3 de febrero de 1965</strong> por el Concejo Cantonal de Pasaje, presidido por <strong>Alberto Serrano Zambrano</strong>.</span></li>
+                                <li><span class="dot"></span><span>Nació como <em>Instituto Municipal de Comercio y Administración</em>.</span></li>
+                                <li><span class="dot"></span><span>Inició clases en mayo de 1965 con <strong>65 alumnos</strong> bajo el primer rector, <strong>Prof. Juan Arévalo Ordoñez</strong>.</span></li>
+                                <li><span class="dot"></span><span>Aval estatal mediante la <strong>Resolución N.º 1912</strong> (29 de octubre de 1965).</span></li>
+                            </ul>
+                        </div>
+                        <div class="info-box dark">
+                            <h3>Nacionalización (1969–1970)</h3>
+                            <p style="margin-bottom: 14px;">
+                                En octubre de 1969 se suscribió el <strong>Decreto Ejecutivo N.º 2009</strong> (Dr. José María Velasco Ibarra), disponiendo que el plantel pasara al Estado fiscal a partir del <strong>1 de abril de 1970</strong>.
+                            </p>
+                            <div style="background: rgba(255,255,255,0.1); padding: 14px; border-radius: 12px; font-size: 0.84rem;">
+                                Las crónicas escolares mencionan el 1 o el 10 de octubre como fecha de firma; en la práctica, la institución celebra sus fiestas en torno al <strong>12 de octubre</strong>.
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- SLIDE 3: GLORIA DEPORTIVA Y CAMPUS PROPIO -->
+                <article class="slide" data-slide="2">
+                    <div class="eyebrow">03 · Expansión e Identidad (1971–1979)</div>
+                    <h2 class="slide-title">Gloria deportiva y sede monumental</h2>
+                    <div class="grid-equal">
+                        <div class="info-box warm">
+                            <h3>Club Deportivo Carmen Mora de Encalada</h3>
+                            <p style="margin-bottom: 10px;">
+                                Fundado en <strong>1971</strong> por estudiantes y docentes bajo la conducción del rector <strong>Prof. Carlos Falquez Batallas</strong>.
+                            </p>
+                            <ul class="clean-list">
+                                <li><span class="dot"></span><span><strong>1973:</strong> Campeón de la Segunda Categoría de El Oro.</span></li>
+                                <li><span class="dot"></span><span><strong>1976-I:</strong> Campeón de la <strong>Serie B de Ecuador</strong>, disputando luego la Serie A.</span></li>
+                                <li><span class="dot"></span><span><strong>1977:</strong> Adoptó el nombre de <em>Bonita Banana Fútbol Club</em>.</span></li>
+                            </ul>
+                        </div>
+                        <div class="info-box">
+                            <h3>Campus en Ochoa León y Av. Jubones</h3>
+                            <p style="margin-bottom: 10px;">
+                                Con planos del <strong>Arq. Gilberto Oramas González</strong> y terrenos adquiridos desde 1972, el complejo inició actividades en <strong>1979</strong>.
+                            </p>
+                            <div class="tag-wrap">
+                                <span class="tag solid">1.600 estudiantes</span>
+                                <span class="tag">80 profesores</span>
+                                <span class="tag">13 administrativos</span>
+                                <span class="tag">7 de servicio</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- SLIDE 4: EVOLUCIÓN ACADÉMICA Y RECTORES -->
+                <article class="slide" data-slide="3">
+                    <div class="eyebrow">04 · Trayectoria Curricular y Liderazgo</div>
+                    <h2 class="slide-title">Evolución académica y autoridades clave</h2>
+                    <div class="grid-equal">
+                        <div class="info-box">
+                            <h3>Oferta educativa</h3>
+                            <p style="margin-bottom: 10px;">
+                                Del enfoque clásico en <em>Comercio y Administración</em> (1965) dio el salto tecnológico en <strong>1988</strong> con la creación de la especialidad de <strong>Informática</strong>.
+                            </p>
+                            <p style="font-weight: 600; color: var(--emerald-deep); margin-top: 8px;">Modalidades actuales:</p>
+                            <div class="tag-wrap">
+                                <span class="tag solid">Bachillerato en Ciencias</span>
+                                <span class="tag solid">Técnico: Informática</span>
+                                <span class="tag solid">Técnico: Contabilidad</span>
+                            </div>
+                        </div>
+                        <div class="info-box">
+                            <h3>Autoridades históricas clave</h3>
+                            <p style="margin-bottom: 10px;">Rectores y rectoras que marcaron distintas etapas del plantel:</p>
+                            <div class="tag-wrap">
+                                <span class="tag">Juan Arévalo Ordoñez</span>
+                                <span class="tag">Carlos Falquez Batallas</span>
+                                <span class="tag">Jorge Carmona Flores</span>
+                                <span class="tag">Elisabeth Beltrán</span>
+                                <span class="tag">Irma Pazmiño García</span>
+                                <span class="tag">Edmundo Ruiz (2025)</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- SLIDE 5: INFRAESTRUCTURA (2019–2023) -->
+                <article class="slide" data-slide="4">
+                    <div class="eyebrow">05 · Resiliencia Comunitaria (2019–2023)</div>
+                    <h2 class="slide-title">Infraestructura y revitalización</h2>
+                    <div class="mini-timeline">
+                        <div class="mt-item highlight">
+                            <span>Julio 2019</span>
+                            <p><strong>Alerta estructural:</strong> Reporte de daños tras más de 40 años de uso, afectando a <strong>1.686 alumnos</strong>.</p>
+                        </div>
+                        <div class="mt-item">
+                            <span>2019</span>
+                            <p><strong>Autogestión:</strong> Padres de familia y Distrito impulsaron mingas, reparaciones y evacuación preventiva.</p>
+                        </div>
+                        <div class="mt-item highlight">
+                            <span>12 Oct 2023</span>
+                            <p><strong>Nueva cubierta:</strong> La Prefectura de El Oro inauguró cubierta metálica e iluminación LED en el patio.</p>
+                        </div>
+                        <div class="mt-item">
+                            <span>Impacto</span>
+                            <p>Espacio protegido y renovado para actos cívicos, académicos y deportivos.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- SLIDE 6: PRESENTE Y 61.º ANIVERSARIO -->
+                <article class="slide" data-slide="5">
+                    <div class="eyebrow">06 · Actualidad y Futuro (2024–2026)</div>
+                    <h2 class="slide-title">Presente y 61.º Aniversario</h2>
+                    <div class="grid-3">
+                        <div class="info-box">
+                            <h3>Nov. 2024 · Innovación</h3>
+                            <p>Estudiantes de Informática desarrollan prototipos de <strong>robótica con Arduino</strong> destacados en prensa regional.</p>
+                        </div>
+                        <div class="info-box warm">
+                            <h3>Mar. 2025 · Graduación</h3>
+                            <p><strong>368 bachilleres</strong> incorporados. Mejor bachiller: <strong>Nahomi Jamilet Durán</strong> (Contabilidad, <strong>9,94</strong>).</p>
+                        </div>
+                        <div class="info-box dark">
+                            <h3>Oct. 2026 · 61 años</h3>
+                            <p>Consejo Estudiantil 2025–2026 y celebración del <strong>Gran Pregón del Reencuentro Carmelino</strong>.</p>
+                        </div>
+                    </div>
+                    <p class="footnote">
+                        <strong>Nota documental:</strong> Los símbolos oficiales propios de la institución (bandera, escudo e himno con sus autores) no cuentan aún con fuente primaria pública verificable y requieren contrastación en el archivo histórico interno del plantel.
+                    </p>
+                </article>
+
+            </div>
+
+            <!-- Controles de navegación del Deck -->
+            <nav class="deck-footer" aria-label="Navegación de diapositivas">
+                <button class="nav-btn" id="btn-prev" onclick="changeSlide(-1)">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+                    <span>Anterior</span>
+                </button>
+
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <div class="progress-dots" id="dots-container"></div>
+                    <div class="slide-num" id="slide-counter">1 / 6</div>
+                </div>
+
+                <button class="nav-btn" id="btn-next" onclick="changeSlide(1)">
+                    <span>Siguiente</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+            </nav>
+        </section>
+
+        <!-- =========================================
+             VISTA 2: MOSAICO BENTO (VISTA RÁPIDA)
+             ========================================= -->
+        <section id="bento-view" aria-label="Vista rápida en mosaico Bento">
+            <div class="bento-grid">
+                <div class="bento-card dark col-8">
+                    <div class="eyebrow" style="color: #f4c6b5;">Pasaje, El Oro · AMIE 07H00821</div>
+                    <h2 style="font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 10px;">Unidad Educativa Carmen Mora de Encalada</h2>
+                    <p>Resumen histórico en 6 décadas (1965–2026): origen municipal, nacionalización, proyección deportiva, campus monumental y formación técnica contemporánea.</p>
+                </div>
+
+                <div class="bento-card warm col-4" style="display: flex; flex-direction: column; justify-content: center; text-align: center;">
+                    <div class="font-display" style="font-size: 3.2rem; font-weight: 800; color: var(--terracotta); line-height: 1;">61</div>
+                    <p style="font-weight: 700; color: var(--emerald-deep); margin-top: 6px;">Años de historia</p>
+                    <p style="font-size: 0.8rem; color: var(--muted);">Gran Pregón del Reencuentro (oct. 2026)</p>
+                </div>
+
+                <div class="bento-card col-6">
+                    <h3>Orígenes y Nacionalización (1965–1970)</h3>
+                    <p>Fundada el <strong>3 de feb. de 1965</strong> por el Concejo Cantonal (Pdte. Alberto Serrano Zambrano) como Instituto Municipal de Comercio y Administración. <strong>65 alumnos</strong> bajo Prof. Juan Arévalo Ordoñez. Nacionalizada por Decreto N.º 2009 (vigente desde el 1 abr. 1970).</p>
+                </div>
+
+                <div class="bento-card col-6">
+                    <h3>Gloria Deportiva y Campus (1971–1979)</h3>
+                    <p>El <strong>Club Deportivo Carmen Mora de Encalada</strong> (1971, Prof. Carlos Falquez) fue campeón provincial (1973) y de Serie B (1976-I) antes de pasar a Bonita Banana FC (1977). Sede monumental inaugurada en <strong>1979</strong> en Ochoa León y Av. Jubones para <strong>1.600 estudiantes</strong>.</p>
+                </div>
+
+                <div class="bento-card col-4">
+                    <h3>Oferta y Rectores</h3>
+                    <p>Informática creada en <strong>1988</strong>. Hoy ofrece Ciencias y Técnico (Informática y Contabilidad). Autoridades clave: Arévalo, Falquez, Carmona, Beltrán, Pazmiño y Ruiz.</p>
+                </div>
+
+                <div class="bento-card col-4">
+                    <h3>Infraestructura (2019–2023)</h3>
+                    <p>Tras la alerta estructural de julio de 2019 (1.686 alumnos) y la acción comunitaria, el <strong>12 de octubre de 2023</strong> se inauguró la cubierta metálica con iluminación LED.</p>
+                </div>
+
+                <div class="bento-card col-4">
+                    <h3>Logros Recientes (2024–2025)</h3>
+                    <p>Robótica con Arduino (nov. 2024) y <strong>368 bachilleres graduados</strong> (mar. 2025; mejor bachiller Nahomi Durán con 9,94).</p>
+                </div>
+
+                <div class="bento-card col-12" style="padding: 16px 24px;">
+                    <p style="font-size: 0.8rem; color: var(--muted);">
+                        <strong>Nota documental:</strong> Los símbolos oficiales propios del colegio (bandera, escudo e himno con sus autores) requieren verificación directa en el archivo histórico interno de la institución.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- JavaScript ligero para navegación, teclado, swipe móvil y cambio de vista -->
+    <script>
+        const slides = Array.from(document.querySelectorAll('.slide'));
+        const dotsContainer = document.getElementById('dots-container');
+        const counterEl = document.getElementById('slide-counter');
+        const btnPrev = document.getElementById('btn-prev');
+        const btnNext = document.getElementById('btn-next');
+        let currentIndex = 0;
+
+        // Generar puntos indicadores dinámicamente
+        slides.forEach((_, idx) => {
+            const dot = document.createElement('button');
+            dot.className = 'p-dot' + (idx === 0 ? ' active' : '');
+            dot.setAttribute('aria-label', `Ir a la diapositiva ${idx + 1}`);
+            dot.addEventListener('click', () => goToSlide(idx));
+            dotsContainer.appendChild(dot);
+        });
+
+        function updateUI() {
+            slides.forEach((slide, idx) => {
+                slide.classList.toggle('active', idx === currentIndex);
+            });
+            const dots = document.querySelectorAll('.p-dot');
+            dots.forEach((dot, idx) => {
+                dot.classList.toggle('active', idx === currentIndex);
+            });
+            counterEl.textContent = `${currentIndex + 1} / ${slides.length}`;
+            btnPrev.disabled = currentIndex === 0;
+            btnNext.disabled = currentIndex === slides.length - 1;
+        }
+
+        function goToSlide(index) {
+            currentIndex = Math.max(0, Math.min(index, slides.length - 1));
+            updateUI();
+        }
+
+        function changeSlide(delta) {
+            goToSlide(currentIndex + delta);
+        }
+
+        // Alternar entre Vista Diapositivas y Vista Bento
+        function switchMode(mode) {
+            const deckView = document.getElementById('deck-view');
+            const bentoView = document.getElementById('bento-view');
+            const btnDeck = document.getElementById('btn-mode-deck');
+            const btnBento = document.getElementById('btn-mode-bento');
+
+            if (mode === 'bento') {
+                deckView.style.display = 'none';
+                bentoView.style.display = 'block';
+                btnDeck.classList.remove('active');
+                btnBento.classList.add('active');
+            } else {
+                bentoView.style.display = 'none';
+                deckView.style.display = 'flex';
+                btnBento.classList.remove('active');
+                btnDeck.classList.add('active');
+            }
+        }
+
+        // Navegación con flechas del teclado
+        document.addEventListener('keydown', (e) => {
+            if (document.getElementById('deck-view').style.display === 'none') return;
+            if (e.key === 'ArrowRight') changeSlide(1);
+            if (e.key === 'ArrowLeft') changeSlide(-1);
+        });
+
+        // Soporte táctil (Swipe) para móvil
+        const stage = document.getElementById('swipe-stage');
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        stage.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+
+        stage.addEventListener('touchend', (e) => {
+            touchEndX = e.changedTouches[0].screenX;
+            const diff = touchStartX - touchEndX;
+            if (Math.abs(diff) > 50) {
+                if (diff > 0) changeSlide(1);
+                else changeSlide(-1);
+            }
+        }, { passive: true });
+
+        // Inicializar estado
+        updateUI();
+    </script>
+</body>
+</html>
