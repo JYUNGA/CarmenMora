@@ -1,18 +1,17 @@
 <!DOCTYPE html>
+
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Carmen Mora de Encalada | Síntesis Histórica (1965–2026)</title>
-    <meta name="description" content="Presentación compacta en formato diapositivas y mosaico Bento sobre la Unidad Educativa Carmen Mora de Encalada, Pasaje, El Oro (AMIE 07H00821).">
-
-    <!-- Google Fonts: Fraunces (Editorial Display) & Plus Jakarta Sans (UI/Cuerpo) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Estilos CSS puros y ligeros (Sin frameworks externos para carga instantánea en GitHub Pages) -->
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Carmen Mora de Encalada | Síntesis Histórica (1965–2026)</title>
+<meta content="Presentación compacta en formato diapositivas y mosaico Bento sobre la Unidad Educativa Carmen Mora de Encalada, Pasaje, El Oro (AMIE 07H00821)." name="description"/>
+<!-- Google Fonts: Fraunces (Editorial Display) & Plus Jakarta Sans (UI/Cuerpo) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Estilos CSS puros y ligeros (Sin frameworks externos para carga instantánea en GitHub Pages) -->
+<style>
         :root {
             --emerald-deep: #0f3d2e;
             --emerald-mid: #1c5e46;
@@ -575,297 +574,399 @@
                 padding: 10px 14px;
             }
         }
-    </style>
+    
+        /* =========================================
+           ESCUDO INSTITUCIONAL Y CRÉDITOS
+           ========================================= */
+        .brand-mark {
+            overflow: hidden;
+        }
+        .brand-mark img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 12px;
+            background: #fff;
+            padding: 3px;
+            display: block;
+        }
+        .emblem-box .emblem-card {
+            width: 260px;
+            height: 260px;
+            border-radius: 28px;
+            background: var(--cream-card);
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px;
+        }
+        .emblem-box .emblem-card img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+        .site-footer {
+            width: 100%;
+            max-width: 1180px;
+            margin: 8px auto 26px;
+            padding: 0 20px;
+        }
+        .footer-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+            background: var(--emerald-deep);
+            color: var(--cream-sand);
+            border-radius: var(--radius-xl);
+            padding: 18px 22px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(200, 90, 50, 0.35);
+        }
+        .footer-qr-block {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            min-width: 0;
+        }
+        .footer-qr {
+            background: #fff;
+            padding: 8px;
+            border-radius: 14px;
+            line-height: 0;
+            flex-shrink: 0;
+        }
+        .footer-qr img {
+            width: 78px;
+            height: 78px;
+            display: block;
+        }
+        .footer-qr-title {
+            font-family: 'Fraunces', serif;
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: #fff;
+            line-height: 1.2;
+            margin-bottom: 3px;
+        }
+        .footer-qr-text {
+            font-size: 0.78rem;
+            color: rgba(246, 242, 234, 0.82);
+            margin-bottom: 3px;
+        }
+        .footer-qr-link {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #f4c6b5;
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .footer-credit {
+            text-align: right;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            margin-left: auto;
+        }
+        .footer-credit span {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #f4c6b5;
+            font-weight: 700;
+        }
+        .footer-credit strong {
+            font-family: 'Fraunces', serif;
+            font-size: 1.25rem;
+            color: #fff;
+        }
+        .footer-credit small {
+            font-size: 0.72rem;
+            color: rgba(246, 242, 234, 0.8);
+        }
+        @media (max-width: 560px) {
+            .footer-credit { text-align: left; margin-left: 0; }
+        }
+</style>
 </head>
 <body>
-
-    <!-- Barra Superior -->
-    <header class="topbar">
-        <div class="brand">
-            <div class="brand-mark" aria-hidden="true">
-                <!-- Emblema geométrico minimalista -->
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f6f2ea" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M12 3L4 9v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-8-6z"/>
-                    <path d="M9 21V12h6v9" stroke="#f4c6b5"/>
-                </svg>
-            </div>
-            <div class="brand-text">
-                <strong>Carmen Mora de Encalada</strong>
-                <span>AMIE 07H00821 · Pasaje, El Oro</span>
-            </div>
-        </div>
-
-        <!-- Selector de Vista: Diapositivas vs Mosaico Bento -->
-        <div class="mode-switch" role="tablist" aria-label="Cambiar modo de visualización">
-            <button class="mode-btn active" id="btn-mode-deck" onclick="switchMode('deck')">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M8 10h8M8 14h5"/></svg>
+<!-- Barra Superior -->
+<header class="topbar">
+<div class="brand">
+<div aria-hidden="true" class="brand-mark"><img alt="Escudo de la Unidad Educativa Carmen Mora de Encalada" src="Escudo.webp"/></div>
+<div class="brand-text">
+<strong>Carmen Mora de Encalada</strong>
+<span>AMIE 07H00821 · Pasaje, El Oro</span>
+</div>
+</div>
+<!-- Selector de Vista: Diapositivas vs Mosaico Bento -->
+<div aria-label="Cambiar modo de visualización" class="mode-switch" role="tablist">
+<button class="mode-btn active" id="btn-mode-deck" onclick="switchMode('deck')">
+<svg fill="none" height="14" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" width="14"><rect height="16" rx="3" width="20" x="2" y="4"></rect><path d="M8 10h8M8 14h5"></path></svg>
                 Diapositivas
             </button>
-            <button class="mode-btn" id="btn-mode-bento" onclick="switchMode('bento')">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+<button class="mode-btn" id="btn-mode-bento" onclick="switchMode('bento')">
+<svg fill="none" height="14" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" width="14"><rect height="7" rx="1.5" width="7" x="3" y="3"></rect><rect height="7" rx="1.5" width="7" x="14" y="3"></rect><rect height="7" rx="1.5" width="7" x="3" y="14"></rect><rect height="7" rx="1.5" width="7" x="14" y="14"></rect></svg>
                 Vista Bento
             </button>
-        </div>
-    </header>
-
-    <!-- Contenido Principal -->
-    <main class="app-main">
-
-        <!-- =========================================
+</div>
+</header>
+<!-- Contenido Principal -->
+<main class="app-main">
+<!-- =========================================
              VISTA 1: DECK DE 6 DIAPOSITIVAS
              ========================================= -->
-        <section id="deck-view" aria-label="Presentación por diapositivas">
-            <div class="deck-stage" id="swipe-stage">
-
-                <!-- SLIDE 1: PORTADA -->
-                <article class="slide active" data-slide="0">
-                    <div class="grid-2">
-                        <div>
-                            <div class="eyebrow">Reseña Histórica · Edición Compacta</div>
-                            <h1 class="slide-title">Unidad Educativa<br>Carmen Mora de Encalada</h1>
-                            <p style="font-size: 1.05rem; color: var(--muted); margin-bottom: 24px; max-width: 52ch;">
+<section aria-label="Presentación por diapositivas" id="deck-view">
+<div class="deck-stage" id="swipe-stage">
+<!-- SLIDE 1: PORTADA -->
+<article class="slide active" data-slide="0">
+<div class="grid-2">
+<div>
+<div class="eyebrow">Reseña Histórica · Edición Compacta</div>
+<h1 class="slide-title">Unidad Educativa<br/>Carmen Mora de Encalada</h1>
+<p style="font-size: 1.05rem; color: var(--muted); margin-bottom: 10px; max-width: 52ch;">
                                 Más de seis décadas de educación pública en <strong>Pasaje, provincia de El Oro</strong>. Sostenimiento fiscal y código <strong>AMIE 07H00821</strong>.
-                            </p>
-                            <div class="grid-3">
-                                <div class="stat-pill">
-                                    <div class="num">1965</div>
-                                    <div class="label">Año de fundación</div>
-                                </div>
-                                <div class="stat-pill accent">
-                                    <div class="num">61</div>
-                                    <div class="label">Aniversario (oct. 2026)</div>
-                                </div>
-                                <div class="stat-pill">
-                                    <div class="num">368</div>
-                                    <div class="label">Bachilleres (2025)</div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="emblem-box" style="display: flex; justify-content: center;">
-                            <!-- Gráfico SVG abstracto/editorial -->
-                            <svg width="260" height="260" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                <rect x="18" y="18" width="224" height="224" rx="48" fill="#0f3d2e"/>
-                                <circle cx="130" cy="130" r="78" stroke="#f6f2ea" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="6 6"/>
-                                <path d="M84 166L130 82L176 166H84Z" stroke="#c85a32" stroke-width="4" stroke-linejoin="round"/>
-                                <path d="M104 166L130 116L156 166" stroke="#f6f2ea" stroke-width="3" stroke-linejoin="round"/>
-                                <circle cx="130" cy="64" r="7" fill="#c85a32"/>
-                                <text x="130" y="202" text-anchor="middle" fill="#f6f2ea" font-family="Fraunces, serif" font-size="18" font-weight="700">1965 — 2026</text>
-                            </svg>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- SLIDE 2: ORÍGENES Y NACIONALIZACIÓN -->
-                <article class="slide" data-slide="1">
-                    <div class="eyebrow">02 · Orígenes y Nacionalización (1965–1970)</div>
-                    <h2 class="slide-title">De instituto municipal a colegio nacional</h2>
-                    <div class="grid-equal">
-                        <div class="info-box">
-                            <h3>Fundación Municipal (1965)</h3>
-                            <ul class="clean-list">
-                                <li><span class="dot"></span><span>Creado el <strong>3 de febrero de 1965</strong> por el Concejo Cantonal de Pasaje, presidido por <strong>Alberto Serrano Zambrano</strong>.</span></li>
-                                <li><span class="dot"></span><span>Nació como <em>Instituto Municipal de Comercio y Administración</em>.</span></li>
-                                <li><span class="dot"></span><span>Inició clases en mayo de 1965 con <strong>65 alumnos</strong> bajo el primer rector, <strong>Prof. Juan Arévalo Ordoñez</strong>.</span></li>
-                                <li><span class="dot"></span><span>Aval estatal mediante la <strong>Resolución N.º 1912</strong> (29 de octubre de 1965).</span></li>
-                            </ul>
-                        </div>
-                        <div class="info-box dark">
-                            <h3>Nacionalización (1969–1970)</h3>
-                            <p style="margin-bottom: 14px;">
+                            </p><p class="credit-line" style="font-size:0.98rem;font-weight:600;color:var(--terracotta);margin-bottom:22px;">Presentado por: <strong>Jeison Guarango</strong></p>
+<div class="grid-3">
+<div class="stat-pill">
+<div class="num">1965</div>
+<div class="label">Año de fundación</div>
+</div>
+<div class="stat-pill accent">
+<div class="num">61</div>
+<div class="label">Aniversario (oct. 2026)</div>
+</div>
+<div class="stat-pill">
+<div class="num">368</div>
+<div class="label">Bachilleres (2025)</div>
+</div>
+</div>
+</div>
+<div class="emblem-box" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;">
+<div class="emblem-card">
+<img alt="Escudo de la Unidad Educativa Carmen Mora de Encalada" src="Escudo.webp"/>
+</div>
+<span style="font-family:'Fraunces',serif;font-weight:700;color:var(--emerald-deep);font-size:0.95rem;letter-spacing:0.04em;">1965 — 2026</span>
+</div>
+</div>
+</article>
+<!-- SLIDE 2: ORÍGENES Y NACIONALIZACIÓN -->
+<article class="slide" data-slide="1">
+<div class="eyebrow">02 · Orígenes y Nacionalización (1965–1970)</div>
+<h2 class="slide-title">De instituto municipal a colegio nacional</h2>
+<div class="grid-equal">
+<div class="info-box">
+<h3>Fundación Municipal (1965)</h3>
+<ul class="clean-list">
+<li><span class="dot"></span><span>Creado el <strong>3 de febrero de 1965</strong> por el Concejo Cantonal de Pasaje, presidido por <strong>Alberto Serrano Zambrano</strong>.</span></li>
+<li><span class="dot"></span><span>Nació como <em>Instituto Municipal de Comercio y Administración</em>.</span></li>
+<li><span class="dot"></span><span>Inició clases en mayo de 1965 con <strong>65 alumnos</strong> bajo el primer rector, <strong>Prof. Juan Arévalo Ordoñez</strong>.</span></li>
+<li><span class="dot"></span><span>Aval estatal mediante la <strong>Resolución N.º 1912</strong> (29 de octubre de 1965).</span></li>
+</ul>
+</div>
+<div class="info-box dark">
+<h3>Nacionalización (1969–1970)</h3>
+<p style="margin-bottom: 14px;">
                                 En octubre de 1969 se suscribió el <strong>Decreto Ejecutivo N.º 2009</strong> (Dr. José María Velasco Ibarra), disponiendo que el plantel pasara al Estado fiscal a partir del <strong>1 de abril de 1970</strong>.
                             </p>
-                            <div style="background: rgba(255,255,255,0.1); padding: 14px; border-radius: 12px; font-size: 0.84rem;">
+<div style="background: rgba(255,255,255,0.1); padding: 14px; border-radius: 12px; font-size: 0.84rem;">
                                 Las crónicas escolares mencionan el 1 o el 10 de octubre como fecha de firma; en la práctica, la institución celebra sus fiestas en torno al <strong>12 de octubre</strong>.
                             </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- SLIDE 3: GLORIA DEPORTIVA Y CAMPUS PROPIO -->
-                <article class="slide" data-slide="2">
-                    <div class="eyebrow">03 · Expansión e Identidad (1971–1979)</div>
-                    <h2 class="slide-title">Gloria deportiva y sede monumental</h2>
-                    <div class="grid-equal">
-                        <div class="info-box warm">
-                            <h3>Club Deportivo Carmen Mora de Encalada</h3>
-                            <p style="margin-bottom: 10px;">
+</div>
+</div>
+</article>
+<!-- SLIDE 3: GLORIA DEPORTIVA Y CAMPUS PROPIO -->
+<article class="slide" data-slide="2">
+<div class="eyebrow">03 · Expansión e Identidad (1971–1979)</div>
+<h2 class="slide-title">Gloria deportiva y sede monumental</h2>
+<div class="grid-equal">
+<div class="info-box warm">
+<h3>Club Deportivo Carmen Mora de Encalada</h3>
+<p style="margin-bottom: 10px;">
                                 Fundado en <strong>1971</strong> por estudiantes y docentes bajo la conducción del rector <strong>Prof. Carlos Falquez Batallas</strong>.
                             </p>
-                            <ul class="clean-list">
-                                <li><span class="dot"></span><span><strong>1973:</strong> Campeón de la Segunda Categoría de El Oro.</span></li>
-                                <li><span class="dot"></span><span><strong>1976-I:</strong> Campeón de la <strong>Serie B de Ecuador</strong>, disputando luego la Serie A.</span></li>
-                                <li><span class="dot"></span><span><strong>1977:</strong> Adoptó el nombre de <em>Bonita Banana Fútbol Club</em>.</span></li>
-                            </ul>
-                        </div>
-                        <div class="info-box">
-                            <h3>Campus en Ochoa León y Av. Jubones</h3>
-                            <p style="margin-bottom: 10px;">
+<ul class="clean-list">
+<li><span class="dot"></span><span><strong>1973:</strong> Campeón de la Segunda Categoría de El Oro.</span></li>
+<li><span class="dot"></span><span><strong>1976-I:</strong> Campeón de la <strong>Serie B de Ecuador</strong>, disputando luego la Serie A.</span></li>
+<li><span class="dot"></span><span><strong>1977:</strong> Adoptó el nombre de <em>Bonita Banana Fútbol Club</em>.</span></li>
+</ul>
+</div>
+<div class="info-box">
+<h3>Campus en Ochoa León y Av. Jubones</h3>
+<p style="margin-bottom: 10px;">
                                 Con planos del <strong>Arq. Gilberto Oramas González</strong> y terrenos adquiridos desde 1972, el complejo inició actividades en <strong>1979</strong>.
                             </p>
-                            <div class="tag-wrap">
-                                <span class="tag solid">1.600 estudiantes</span>
-                                <span class="tag">80 profesores</span>
-                                <span class="tag">13 administrativos</span>
-                                <span class="tag">7 de servicio</span>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- SLIDE 4: EVOLUCIÓN ACADÉMICA Y RECTORES -->
-                <article class="slide" data-slide="3">
-                    <div class="eyebrow">04 · Trayectoria Curricular y Liderazgo</div>
-                    <h2 class="slide-title">Evolución académica y autoridades clave</h2>
-                    <div class="grid-equal">
-                        <div class="info-box">
-                            <h3>Oferta educativa</h3>
-                            <p style="margin-bottom: 10px;">
+<div class="tag-wrap">
+<span class="tag solid">1.600 estudiantes</span>
+<span class="tag">80 profesores</span>
+<span class="tag">13 administrativos</span>
+<span class="tag">7 de servicio</span>
+</div>
+</div>
+</div>
+</article>
+<!-- SLIDE 4: EVOLUCIÓN ACADÉMICA Y RECTORES -->
+<article class="slide" data-slide="3">
+<div class="eyebrow">04 · Trayectoria Curricular y Liderazgo</div>
+<h2 class="slide-title">Evolución académica y autoridades clave</h2>
+<div class="grid-equal">
+<div class="info-box">
+<h3>Oferta educativa</h3>
+<p style="margin-bottom: 10px;">
                                 Del enfoque clásico en <em>Comercio y Administración</em> (1965) dio el salto tecnológico en <strong>1988</strong> con la creación de la especialidad de <strong>Informática</strong>.
                             </p>
-                            <p style="font-weight: 600; color: var(--emerald-deep); margin-top: 8px;">Modalidades actuales:</p>
-                            <div class="tag-wrap">
-                                <span class="tag solid">Bachillerato en Ciencias</span>
-                                <span class="tag solid">Técnico: Informática</span>
-                                <span class="tag solid">Técnico: Contabilidad</span>
-                            </div>
-                        </div>
-                        <div class="info-box">
-                            <h3>Autoridades históricas clave</h3>
-                            <p style="margin-bottom: 10px;">Rectores y rectoras que marcaron distintas etapas del plantel:</p>
-                            <div class="tag-wrap">
-                                <span class="tag">Juan Arévalo Ordoñez</span>
-                                <span class="tag">Carlos Falquez Batallas</span>
-                                <span class="tag">Jorge Carmona Flores</span>
-                                <span class="tag">Elisabeth Beltrán</span>
-                                <span class="tag">Irma Pazmiño García</span>
-                                <span class="tag">Edmundo Ruiz (2025)</span>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- SLIDE 5: INFRAESTRUCTURA (2019–2023) -->
-                <article class="slide" data-slide="4">
-                    <div class="eyebrow">05 · Resiliencia Comunitaria (2019–2023)</div>
-                    <h2 class="slide-title">Infraestructura y revitalización</h2>
-                    <div class="mini-timeline">
-                        <div class="mt-item highlight">
-                            <span>Julio 2019</span>
-                            <p><strong>Alerta estructural:</strong> Reporte de daños tras más de 40 años de uso, afectando a <strong>1.686 alumnos</strong>.</p>
-                        </div>
-                        <div class="mt-item">
-                            <span>2019</span>
-                            <p><strong>Autogestión:</strong> Padres de familia y Distrito impulsaron mingas, reparaciones y evacuación preventiva.</p>
-                        </div>
-                        <div class="mt-item highlight">
-                            <span>12 Oct 2023</span>
-                            <p><strong>Nueva cubierta:</strong> La Prefectura de El Oro inauguró cubierta metálica e iluminación LED en el patio.</p>
-                        </div>
-                        <div class="mt-item">
-                            <span>Impacto</span>
-                            <p>Espacio protegido y renovado para actos cívicos, académicos y deportivos.</p>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- SLIDE 6: PRESENTE Y 61.º ANIVERSARIO -->
-                <article class="slide" data-slide="5">
-                    <div class="eyebrow">06 · Actualidad y Futuro (2024–2026)</div>
-                    <h2 class="slide-title">Presente y 61.º Aniversario</h2>
-                    <div class="grid-3">
-                        <div class="info-box">
-                            <h3>Nov. 2024 · Innovación</h3>
-                            <p>Estudiantes de Informática desarrollan prototipos de <strong>robótica con Arduino</strong> destacados en prensa regional.</p>
-                        </div>
-                        <div class="info-box warm">
-                            <h3>Mar. 2025 · Graduación</h3>
-                            <p><strong>368 bachilleres</strong> incorporados. Mejor bachiller: <strong>Nahomi Jamilet Durán</strong> (Contabilidad, <strong>9,94</strong>).</p>
-                        </div>
-                        <div class="info-box dark">
-                            <h3>Oct. 2026 · 61 años</h3>
-                            <p>Consejo Estudiantil 2025–2026 y celebración del <strong>Gran Pregón del Reencuentro Carmelino</strong>.</p>
-                        </div>
-                    </div>
-                    <p class="footnote">
-                        <strong>Nota documental:</strong> Los símbolos oficiales propios de la institución (bandera, escudo e himno con sus autores) no cuentan aún con fuente primaria pública verificable y requieren contrastación en el archivo histórico interno del plantel.
+<p style="font-weight: 600; color: var(--emerald-deep); margin-top: 8px;">Modalidades actuales:</p>
+<div class="tag-wrap">
+<span class="tag solid">Bachillerato en Ciencias</span>
+<span class="tag solid">Técnico: Informática</span>
+<span class="tag solid">Técnico: Contabilidad</span>
+</div>
+</div>
+<div class="info-box">
+<h3>Autoridades históricas clave</h3>
+<p style="margin-bottom: 10px;">Rectores y rectoras que marcaron distintas etapas del plantel:</p>
+<div class="tag-wrap">
+<span class="tag">Juan Arévalo Ordoñez</span>
+<span class="tag">Carlos Falquez Batallas</span>
+<span class="tag">Jorge Carmona Flores</span>
+<span class="tag">Elisabeth Beltrán</span>
+<span class="tag">Irma Pazmiño García</span>
+<span class="tag">Edmundo Ruiz (2025)</span>
+</div>
+</div>
+</div>
+</article>
+<!-- SLIDE 5: INFRAESTRUCTURA (2019–2023) -->
+<article class="slide" data-slide="4">
+<div class="eyebrow">05 · Resiliencia Comunitaria (2019–2023)</div>
+<h2 class="slide-title">Infraestructura y revitalización</h2>
+<div class="mini-timeline">
+<div class="mt-item highlight">
+<span>Julio 2019</span>
+<p><strong>Alerta estructural:</strong> Reporte de daños tras más de 40 años de uso, afectando a <strong>1.686 alumnos</strong>.</p>
+</div>
+<div class="mt-item">
+<span>2019</span>
+<p><strong>Autogestión:</strong> Padres de familia y Distrito impulsaron mingas, reparaciones y evacuación preventiva.</p>
+</div>
+<div class="mt-item highlight">
+<span>12 Oct 2023</span>
+<p><strong>Nueva cubierta:</strong> La Prefectura de El Oro inauguró cubierta metálica e iluminación LED en el patio.</p>
+</div>
+<div class="mt-item">
+<span>Impacto</span>
+<p>Espacio protegido y renovado para actos cívicos, académicos y deportivos.</p>
+</div>
+</div>
+</article>
+<!-- SLIDE 6: PRESENTE Y 61.º ANIVERSARIO -->
+<article class="slide" data-slide="5">
+<div class="eyebrow">06 · Actualidad y Futuro (2024–2026)</div>
+<h2 class="slide-title">Presente y 61.º Aniversario</h2>
+<div class="grid-3">
+<div class="info-box">
+<h3>Nov. 2024 · Innovación</h3>
+<p>Estudiantes de Informática desarrollan prototipos de <strong>robótica con Arduino</strong> destacados en prensa regional.</p>
+</div>
+<div class="info-box warm">
+<h3>Mar. 2025 · Graduación</h3>
+<p><strong>368 bachilleres</strong> incorporados. Mejor bachiller: <strong>Nahomi Jamilet Durán</strong> (Contabilidad, <strong>9,94</strong>).</p>
+</div>
+<div class="info-box dark">
+<h3>Oct. 2026 · 61 años</h3>
+<p>Consejo Estudiantil 2025–2026 y celebración del <strong>Gran Pregón del Reencuentro Carmelino</strong>.</p>
+</div>
+</div>
+<p class="footnote">
+<strong>Nota documental:</strong> Los símbolos oficiales propios de la institución (bandera, escudo e himno con sus autores) no cuentan aún con fuente primaria pública verificable y requieren contrastación en el archivo histórico interno del plantel.
                     </p>
-                </article>
-
-            </div>
-
-            <!-- Controles de navegación del Deck -->
-            <nav class="deck-footer" aria-label="Navegación de diapositivas">
-                <button class="nav-btn" id="btn-prev" onclick="changeSlide(-1)">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
-                    <span>Anterior</span>
-                </button>
-
-                <div style="display: flex; align-items: center; gap: 12px;">
-                    <div class="progress-dots" id="dots-container"></div>
-                    <div class="slide-num" id="slide-counter">1 / 6</div>
-                </div>
-
-                <button class="nav-btn" id="btn-next" onclick="changeSlide(1)">
-                    <span>Siguiente</span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
-                </button>
-            </nav>
-        </section>
-
-        <!-- =========================================
+</article>
+</div>
+<!-- Controles de navegación del Deck -->
+<nav aria-label="Navegación de diapositivas" class="deck-footer">
+<button class="nav-btn" id="btn-prev" onclick="changeSlide(-1)">
+<svg fill="none" height="16" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" width="16"><path d="M15 18l-6-6 6-6"></path></svg>
+<span>Anterior</span>
+</button>
+<div style="display: flex; align-items: center; gap: 12px;">
+<div class="progress-dots" id="dots-container"></div>
+<div class="slide-num" id="slide-counter">1 / 6</div>
+</div>
+<button class="nav-btn" id="btn-next" onclick="changeSlide(1)">
+<span>Siguiente</span>
+<svg fill="none" height="16" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" width="16"><path d="M9 18l6-6-6-6"></path></svg>
+</button>
+</nav>
+</section>
+<!-- =========================================
              VISTA 2: MOSAICO BENTO (VISTA RÁPIDA)
              ========================================= -->
-        <section id="bento-view" aria-label="Vista rápida en mosaico Bento">
-            <div class="bento-grid">
-                <div class="bento-card dark col-8">
-                    <div class="eyebrow" style="color: #f4c6b5;">Pasaje, El Oro · AMIE 07H00821</div>
-                    <h2 style="font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 10px;">Unidad Educativa Carmen Mora de Encalada</h2>
-                    <p>Resumen histórico en 6 décadas (1965–2026): origen municipal, nacionalización, proyección deportiva, campus monumental y formación técnica contemporánea.</p>
-                </div>
-
-                <div class="bento-card warm col-4" style="display: flex; flex-direction: column; justify-content: center; text-align: center;">
-                    <div class="font-display" style="font-size: 3.2rem; font-weight: 800; color: var(--terracotta); line-height: 1;">61</div>
-                    <p style="font-weight: 700; color: var(--emerald-deep); margin-top: 6px;">Años de historia</p>
-                    <p style="font-size: 0.8rem; color: var(--muted);">Gran Pregón del Reencuentro (oct. 2026)</p>
-                </div>
-
-                <div class="bento-card col-6">
-                    <h3>Orígenes y Nacionalización (1965–1970)</h3>
-                    <p>Fundada el <strong>3 de feb. de 1965</strong> por el Concejo Cantonal (Pdte. Alberto Serrano Zambrano) como Instituto Municipal de Comercio y Administración. <strong>65 alumnos</strong> bajo Prof. Juan Arévalo Ordoñez. Nacionalizada por Decreto N.º 2009 (vigente desde el 1 abr. 1970).</p>
-                </div>
-
-                <div class="bento-card col-6">
-                    <h3>Gloria Deportiva y Campus (1971–1979)</h3>
-                    <p>El <strong>Club Deportivo Carmen Mora de Encalada</strong> (1971, Prof. Carlos Falquez) fue campeón provincial (1973) y de Serie B (1976-I) antes de pasar a Bonita Banana FC (1977). Sede monumental inaugurada en <strong>1979</strong> en Ochoa León y Av. Jubones para <strong>1.600 estudiantes</strong>.</p>
-                </div>
-
-                <div class="bento-card col-4">
-                    <h3>Oferta y Rectores</h3>
-                    <p>Informática creada en <strong>1988</strong>. Hoy ofrece Ciencias y Técnico (Informática y Contabilidad). Autoridades clave: Arévalo, Falquez, Carmona, Beltrán, Pazmiño y Ruiz.</p>
-                </div>
-
-                <div class="bento-card col-4">
-                    <h3>Infraestructura (2019–2023)</h3>
-                    <p>Tras la alerta estructural de julio de 2019 (1.686 alumnos) y la acción comunitaria, el <strong>12 de octubre de 2023</strong> se inauguró la cubierta metálica con iluminación LED.</p>
-                </div>
-
-                <div class="bento-card col-4">
-                    <h3>Logros Recientes (2024–2025)</h3>
-                    <p>Robótica con Arduino (nov. 2024) y <strong>368 bachilleres graduados</strong> (mar. 2025; mejor bachiller Nahomi Durán con 9,94).</p>
-                </div>
-
-                <div class="bento-card col-12" style="padding: 16px 24px;">
-                    <p style="font-size: 0.8rem; color: var(--muted);">
-                        <strong>Nota documental:</strong> Los símbolos oficiales propios del colegio (bandera, escudo e himno con sus autores) requieren verificación directa en el archivo histórico interno de la institución.
+<section aria-label="Vista rápida en mosaico Bento" id="bento-view">
+<div class="bento-grid">
+<div class="bento-card dark col-8">
+<div class="eyebrow" style="color: #f4c6b5;">Pasaje, El Oro · AMIE 07H00821</div>
+<h2 style="font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 10px;">Unidad Educativa Carmen Mora de Encalada</h2>
+<p>Resumen histórico en 6 décadas (1965–2026): origen municipal, nacionalización, proyección deportiva, campus monumental y formación técnica contemporánea.</p>
+</div>
+<div class="bento-card warm col-4" style="display: flex; flex-direction: column; justify-content: center; text-align: center;">
+<div class="font-display" style="font-size: 3.2rem; font-weight: 800; color: var(--terracotta); line-height: 1;">61</div>
+<p style="font-weight: 700; color: var(--emerald-deep); margin-top: 6px;">Años de historia</p>
+<p style="font-size: 0.8rem; color: var(--muted);">Gran Pregón del Reencuentro (oct. 2026)</p>
+</div>
+<div class="bento-card col-6">
+<h3>Orígenes y Nacionalización (1965–1970)</h3>
+<p>Fundada el <strong>3 de feb. de 1965</strong> por el Concejo Cantonal (Pdte. Alberto Serrano Zambrano) como Instituto Municipal de Comercio y Administración. <strong>65 alumnos</strong> bajo Prof. Juan Arévalo Ordoñez. Nacionalizada por Decreto N.º 2009 (vigente desde el 1 abr. 1970).</p>
+</div>
+<div class="bento-card col-6">
+<h3>Gloria Deportiva y Campus (1971–1979)</h3>
+<p>El <strong>Club Deportivo Carmen Mora de Encalada</strong> (1971, Prof. Carlos Falquez) fue campeón provincial (1973) y de Serie B (1976-I) antes de pasar a Bonita Banana FC (1977). Sede monumental inaugurada en <strong>1979</strong> en Ochoa León y Av. Jubones para <strong>1.600 estudiantes</strong>.</p>
+</div>
+<div class="bento-card col-4">
+<h3>Oferta y Rectores</h3>
+<p>Informática creada en <strong>1988</strong>. Hoy ofrece Ciencias y Técnico (Informática y Contabilidad). Autoridades clave: Arévalo, Falquez, Carmona, Beltrán, Pazmiño y Ruiz.</p>
+</div>
+<div class="bento-card col-4">
+<h3>Infraestructura (2019–2023)</h3>
+<p>Tras la alerta estructural de julio de 2019 (1.686 alumnos) y la acción comunitaria, el <strong>12 de octubre de 2023</strong> se inauguró la cubierta metálica con iluminación LED.</p>
+</div>
+<div class="bento-card col-4">
+<h3>Logros Recientes (2024–2025)</h3>
+<p>Robótica con Arduino (nov. 2024) y <strong>368 bachilleres graduados</strong> (mar. 2025; mejor bachiller Nahomi Durán con 9,94).</p>
+</div>
+<div class="bento-card col-12" style="padding: 16px 24px;">
+<p style="font-size: 0.8rem; color: var(--muted);">
+<strong>Nota documental:</strong> Los símbolos oficiales propios del colegio (bandera, escudo e himno con sus autores) requieren verificación directa en el archivo histórico interno de la institución.
                     </p>
-                </div>
-            </div>
-        </section>
+</div>
+</div>
+</section>
+</main>
+<footer aria-label="Créditos y acceso digital" class="site-footer">
+<div class="footer-card">
+<div class="footer-qr-block">
+<div class="footer-qr">
+<img alt="Código QR para acceder a la página web" src="qr-carmenmora.png"/>
+</div>
+<div>
+<div class="footer-qr-title">Escanea el código QR para acceder a los datos</div>
+<p class="footer-qr-text">Apunta la cámara de tu celular para ver la síntesis histórica completa en línea.</p>
+<a class="footer-qr-link" href="https://jyunga.github.io/CarmenMora/" rel="noopener" target="_blank">https://jyunga.github.io/CarmenMora/</a>
+</div>
+</div>
+<div class="footer-credit">
+<span>Presentado por</span>
+<strong>Jeison Guarango</strong>
+<small>Unidad Educativa Carmen Mora de Encalada · Pasaje, El Oro</small>
+</div>
+</div>
+</footer>
 
-    </main>
-
-    <!-- JavaScript ligero para navegación, teclado, swipe móvil y cambio de vista -->
-    <script>
+<!-- JavaScript ligero para navegación, teclado, swipe móvil y cambio de vista -->
+<script>
         const slides = Array.from(document.querySelectorAll('.slide'));
         const dotsContainer = document.getElementById('dots-container');
         const counterEl = document.getElementById('slide-counter');
